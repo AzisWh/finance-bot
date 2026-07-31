@@ -1,0 +1,26 @@
+{
+  "name": "finance-bot",
+  "version": "1.0.0",
+  "description": "Personal finance tracker bot for Telegram (income/expenses across multiple banks)",
+  "type": "module",
+  "main": "src/bot.js",
+  "scripts": {
+    "start": "node src/bot.js",
+    "test": "node src/test.js"
+  },
+  "keywords": [
+    "telegram",
+    "bot",
+    "finance",
+    "telegram-bot",
+    "sqlite"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "better-sqlite3": "^13.0.2",
+    "dotenv": "^17.4.2",
+    "grammy": "^1.45.1",
+    "node-cron": "^4.6.0"
+  }
+}

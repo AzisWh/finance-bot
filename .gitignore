@@ -1,0 +1,16 @@
+# secrets
+.env
+
+# your finance data
+data/*.db
+data/*.db-shm
+data/*.db-wal
+data/
+
+# node
+node_modules/
+
+# os/editor
+.DS_Store
+*.log
+npm-debug.log*
